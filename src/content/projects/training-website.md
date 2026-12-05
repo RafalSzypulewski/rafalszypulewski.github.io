@@ -13,7 +13,7 @@ tools:
   ]
 repoUrl: "https://github.com/RafalSzypulewski/TrainingWebsite"
 ciUrl: "https://github.com/RafalSzypulewski/TrainingWebsite/actions/workflows/tests.yml"
-order: 3
+order: 4
 ---
 
 ## What it is

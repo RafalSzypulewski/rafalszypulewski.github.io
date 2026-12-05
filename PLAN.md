@@ -89,8 +89,8 @@ Each one adds a CI job, plus a short blog post if it's worth one.
 The site uses placeholders for these until you provide them:
 
 - [x] Pitch line for the homepage
-- [ ] Short bio and skills list
-- [ ] CV PDF
+- [x] Short bio and skills list
+- [x] CV PDF
 - [x] LinkedIn URL and contact email
 - [x] Projects: Tech Content Radar and PW Practice Lab (TrainingWebsite) replace the placeholder
 

@@ -1,6 +1,6 @@
 ---
-title: "Tech Content Radar"
-description: "A bot that collects, ranks and digests tech content about testing, test automation and AI."
+title: "QA Content Radar"
+description: "A bot that collects, ranks and digests content about testing, test automation and AI."
 tools:
   [
     "Python",
@@ -14,7 +14,7 @@ tools:
   ]
 repoUrl: "https://github.com/RafalSzypulewski/tech-content-radar"
 ciUrl: "https://github.com/RafalSzypulewski/tech-content-radar/actions/workflows/tests.yml"
-order: 2
+order: 1
 ---
 
 ## What it does
@@ -25,7 +25,7 @@ A local run then ranks what's left. It pre-ranks items with multilingual embeddi
 
 ## What I tested
 
-- A pytest suite of 22 test modules, one per part of the pipeline: collectors (RSS, Hacker News), URL canonicalization, text extraction, language detection, keyword pre-filter, ranking, feedback parsing, digest, drafts, email and CLI.
+- A pytest suite of 20 test modules, one per part of the pipeline: collectors (RSS, Hacker News, dev.to), URL canonicalization, text extraction, language detection, keyword pre-filter, ranking, feedback parsing, digest, drafts, email and CLI.
 - No test touches the network or the real LLM. HTTP calls are mocked with `respx`, feeds and pages come from fixtures, and the `claude` CLI is mocked.
 - Ruff lint and pytest run on every push and pull request in GitHub Actions.
 
