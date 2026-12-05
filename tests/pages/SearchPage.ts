@@ -19,8 +19,4 @@ export class SearchPage extends SitePage {
       has: this.page.locator(".pagefind-ui__result-title", { hasText: title }),
     });
   }
-
-  excerpt(result: Locator) {
-    return result.locator(".pagefind-ui__result-excerpt");
-  }
 }
