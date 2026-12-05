@@ -10,9 +10,9 @@ test.describe("Search", () => {
       const result = search.result(title);
 
       await expect(result).toBeVisible();
-      await expect(search.excerpt(result)).not.toContainText(
-        site.editPageLabel
-      );
+      // Check the whole result: posts with headings also get one
+      // sub-result excerpt per heading.
+      await expect(result).not.toContainText(site.editPageLabel);
     });
   }
 });

@@ -1,6 +1,15 @@
 import { test, expect } from "../fixtures";
 import { posts, postsPerPage } from "../data/site";
 
+// The feed escapes titles as XML, e.g. ' becomes &apos;.
+const xmlEscape = (text: string) =>
+  text
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+
 test.describe("Blog", () => {
   test("index lists the newest posts", async ({ blogIndex }) => {
     await blogIndex.goto();
@@ -50,7 +59,7 @@ test.describe("Blog", () => {
         expect(response.status()).toBe(200);
 
         const feed = await response.text();
-        expect(feed).toContain(`<title>${title}</title>`);
+        expect(feed).toContain(`<title>${xmlEscape(title)}</title>`);
         expect(feed).toContain(`${path}</link>`);
       });
     });
